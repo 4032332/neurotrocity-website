@@ -10,10 +10,11 @@ describe('BOOKS', () => {
       ['Little Kid Teacher Shit', 'live'],
       ['Big Kid Teacher Shit', 'live'],
       ['Ambo Sh*t', 'live'],
+      ['More Ambo Sh*t', 'live'],
       ['Gym Sh*t', 'live'],
       ['Cop Sh*t', 'live'],
       ['Firefighter Sh*t', 'live'],
-      ['Parent Sh*t', 'coming-soon'],
+      ['Parent Sh*t', 'live'],
     ]);
   });
 

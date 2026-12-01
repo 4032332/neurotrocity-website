@@ -20,6 +20,7 @@ const BOOKS = {
   // The published FIRE FIGHTER SH*T cover is the alt set, not print/.
   firefighters: 'firefighters/cover/alt/front.png',
   parents: 'parents/cover/print/front.png',
+  ambos2: 'ambos2/cover/print/front.png',
 };
 
 // Front panel + outer bleed, as a fraction of the wrap's height (8.625in / 11.25in).
